@@ -1,5 +1,5 @@
 export const firebaseConfig = {
-  apiKey: 'AIzaSyD-example123',
+  apiKey: 'AIzaSyCZpjhGhAoBkdIqGg0JhOJpUzHxDLcT3GQ',
   authDomain: 'mathdash-ab12c.firebaseapp.com',
   projectId: 'mathdash-ab12c',
   appId: '1:123456789:web:abc123def456',
