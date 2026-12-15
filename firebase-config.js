@@ -1,4 +1,4 @@
-firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyCZpjhGhAoBkdIqGg0JhOJpUzHxDLcT3GQ",
   authDomain: "mathdash-8f525.firebaseapp.com",
   databaseURL: "https://mathdash-8f525-default-rtdb.firebaseio.com",
