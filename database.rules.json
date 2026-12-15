@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "world": {
+      "$world": {
+        ".read": "auth != null && ($world === 'meadow' || $world === 'lagoon' || $world === 'volcano' || $world === 'sky' || $world === 'galaxy')",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid && ($world === 'meadow' || $world === 'lagoon' || $world === 'volcano' || $world === 'sky' || $world === 'galaxy')",
+          ".validate": "newData.hasChildren(['x', 'y', 't'])",
+          "x": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1200" },
+          "y": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 900" },
+          "t": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "say": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 13" },
+          "sayAt": { ".validate": "newData.isNumber()" },
+          "busy": { ".validate": "newData.isBoolean()" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
